@@ -1,3 +1,10 @@
+## Web v2.21 — Progressive Web App — 29 December 2026
+
+- Install ChrisFit from the Android Chrome menu (Install app / Add to Home screen) using the existing HTTPS GitHub Pages URL.
+- Manifest uses standalone display, project-relative scope/start URL, and 192/512 PNG icons with a separate opaque maskable icon; the original logo now has a dark interior and transparent exterior.
+- Versioned service worker precaches only same-origin static app files and supports offline reopening after the initial successful visit. Fitness API requests and writes are never intercepted; existing local-first data snapshot and pending-write queue are unchanged.
+- Close all ChrisFit windows and reopen to activate a waiting update. Bump the service worker cache version with future static releases. No Apps Script or spreadsheet changes/redeployment required.
+
 ## Web v2.20 — Detail / Monthly averages History graph — 25 November 2026
 
 - Added a **Detail level** dropdown on the Graph tab: **Every recorded day** (default) or **Monthly averages**.
